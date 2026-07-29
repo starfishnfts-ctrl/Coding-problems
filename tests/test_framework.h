@@ -81,8 +81,8 @@ std::string to_text(const std::vector<T>& values) {
 
 #define CHECK_EQ(actual, expected)                                        \
   do {                                                                    \
-    const auto& devin_actual = (actual);                                  \
-    const auto& devin_expected = (expected);                              \
+    const auto devin_actual = (actual);                                   \
+    const auto devin_expected = (expected);                              \
     if (!(devin_actual == devin_expected)) {                              \
       ++devin_test_failures;                                              \
       std::cout << "  " << __FILE__ << ":" << __LINE__ << ": " #actual    \
